@@ -32,7 +32,7 @@ jobs:
       # bumped by the monthly bump-spec-ref automation.
       - name: Check out the ACDP spec (pinned)
         id: spec
-        uses: agentcontextdistributionprotocol/acdp-ci/actions/checkout-spec@015910153b61c32abbe018afe85d44868897bf3b # v1
+        uses: agentcontextdistributionprotocol/acdp-ci/actions/checkout-spec@54a7d49fe2da3b70ce5090c62b7b64b6d38d80c6 # v1
         with:
           ref: f3c3e5b4c95c3738c2cc4efece32fe541b59084b
       - uses: actions/setup-python@v7
